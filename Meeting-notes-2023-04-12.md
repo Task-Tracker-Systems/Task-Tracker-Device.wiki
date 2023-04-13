@@ -1,0 +1,4 @@
+ - [USB Device Driver](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s2/api-reference/peripherals/usb_device.html#usb-device-driver) may be used to write files to a section in FLASH with a file system. May be useful for storing configuration or records?
+ - [Simulation of the system on Wokwi](https://wokwi.com/projects/332823121777132114)
+ - [LED Neopixel WS2811 @ Ebay](https://www.ebay.de/itm/164271023212)
+ - Next meeting 2023-04-25 19:30 UTC+2
