@@ -1,3 +1,33 @@
+# Objectives of the Software Architecture
+
+The objectives of the software architecture are:
+
+ - Designed for testability: The software parts have interfaces which allow to test that part individually.
+ - A use case driven approach: The architecture shall be centered on use cases and not depend on implementation details.
+ - Flexible structure: The software shall not be hard to adjust to changing hardware, development frameworks or external/third party libraries.
+
+# Achieving a Flexible Structure
+
+For maintaining flexibility the software architecture shall adhere to:
+
+ - The 'Acyclic Dependencies Principle' in [TCA] p. 112 ff..:  
+   > Allow no cycles in the component dependency graph
+ - The 'Dependency Rule' in [TCA] p. 203 ff.:  
+   > Source code dependencies must point only [...] toward higher-level policies.
+
+For this software the implementation details (lower level) are:
+
+ - The board (hardware) with the processor.
+ - The software development framework (SDK).
+ - Other external/3rd party libraries.
+
+The application (higher level policies) shall not depend on those implementation details.
+
+In contrast the software will commit to the following dependencies:
+
+ - The code may depend on a compiler which is capable to compile C++17 as defined in ISO/IEC 14882:2017.
+ - The code may depend on an implementation of the C++ Standard Library as defined in ISO/IEC 14882:2017.
+  
 # Implementing a Plug-in Architecture
 
 The software is structured in software layers.
