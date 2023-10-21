@@ -1,2 +1,3 @@
 - [some example code of a LVGL compatible SSD1306 driver](https://forum.lvgl.io/t/incorrect-print-after-event/7172)
 - [Blog article describing porting](https://blog.lvgl.io/2019-05-06/oled)
+- [lvgl/lvgl_esp32_drivers/lvgl_tft/ssd1306.h](https://github.com/lvgl/lvgl_esp32_drivers/blob/26fe6e7703162ac9b0ee82405e858dc37b885d1f/lvgl_tft/ssd1306.h)
