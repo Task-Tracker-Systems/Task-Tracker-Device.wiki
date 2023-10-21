@@ -1,0 +1,2 @@
+- [some example code of a LVGL compatible SSD1306 driver](https://forum.lvgl.io/t/incorrect-print-after-event/7172)
+- [Blog article describing porting](https://blog.lvgl.io/2019-05-06/oled)
