@@ -1,5 +1,14 @@
 See [manual](https://docs.wokwi.com/vscode/debugging).
 
+Before starting the Wokwi simulator, one must build the project using the `debug` build configuration.
+Either by
+
+* PlatformIO IDE: start project task "Pre-Debug" or "Pre-Debug All"
+* PlatformIO CLI:  
+  ```
+  platformio debug
+  ```
+
 Configuration to be added to `.vscode/launch.json`:
 
 For Linux:
